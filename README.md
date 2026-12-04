@@ -6,16 +6,16 @@ I'm an MCA graduate passionate about building practical digital solutions throug
 
 I work with WordPress, PHP, JavaScript, and modern web technologies while continuously expanding my knowledge of Python, Generative AI, Machine Learning, and Oracle Cloud Infrastructure.
 
-- 💻 Interested in Web Development and Software Engineering
-- ☁️ Exploring Oracle Cloud Infrastructure
-- 🤖 Learning Generative AI and Machine Learning
-- 🎨 Interested in UI/UX and creative technology
-- 🧪 Exploring AI Evaluation, Software Testing, and Quality Assurance
-- 🌱 Always learning, experimenting, and building projects
+-  Interested in Web Development and Software Engineering
+-  Exploring Oracle Cloud Infrastructure
+-  Learning Generative AI and Machine Learning
+-  Interested in UI/UX and creative technology
+-  Exploring AI Evaluation, Software Testing, and Quality Assurance
+-  Always learning, experimenting, and building projects
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Programming Languages**
 
@@ -39,7 +39,7 @@ Manual Testing · Automated Testing · SEO · Website Optimization
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 **1. AI Output Evaluator**
 
